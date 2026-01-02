@@ -1,0 +1,27 @@
+# Eclipse
+.metadata/
+.recommenders/
+.settings/
+.project
+.classpath
+
+# Build / output
+bin/
+target/
+out/
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# (se usar Gradle)
+.gradle/
+build/
+
+# (se usar IntelliJ por acaso)
+.idea/
+*.iml
